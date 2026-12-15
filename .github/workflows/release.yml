@@ -8,8 +8,7 @@ on:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    # Optional: uncomment if you configure a GitHub Environment (must match crates.io Trusted Publishing setting)
-    # environment: release
+    environment: release
     permissions:
       id-token: write
       contents: read
