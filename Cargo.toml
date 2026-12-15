@@ -1,0 +1,25 @@
+[package]
+name = "dspkg-pick"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+authors = ["OpenKorabli contributors"]
+description = "Pick and extract minimal-size Mir Korabley / World of Warships game resource files directly from remote GameCenter .dspkg archives"
+repository = "https://github.com/OpenKorabli/dspkg-pick"
+documentation = "https://docs.rs/dspkg-pick"
+readme = "README.md"
+keywords = ["wows", "dspkg", "gamecenter", "7z", "extract"]
+categories = ["compression", "games", "network-programming"]
+
+[dependencies]
+gc-download = "0.1.3"
+sevenz-rust2 = { version = "0.21", default-features = false }
+flate2 = "1"
+oozextract = "0.5"
+crc32fast = "1"
+glob-match = "0.2"
+tokio = { version = "1", features = ["rt", "fs"] }
+thiserror = "2"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
